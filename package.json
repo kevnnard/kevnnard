@@ -29,7 +29,7 @@
     "@react-three/fiber": "9.8.2",
     "@tailwindcss/vite": "4.3.5",
     "astro": "7.4.12",
-    "axios": "1.21.1",
+    "axios": "1.22.0",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
     "lucide-react": "1.73.0",
