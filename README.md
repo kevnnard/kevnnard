@@ -316,4 +316,4 @@ Short daily practice sessions in your terminal, for programming, architecture an
   </a>
 </p>
 
-<!-- last-sync: 2026-12-25T12:09:56Z -->
+<!-- last-sync: 2026-12-26T12:09:01Z -->
